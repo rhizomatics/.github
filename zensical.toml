@@ -73,6 +73,7 @@ for installation, configuration and troubleshooting of a specific project:
 - [signalk-cli](https://signalk-cli.rhizomatics.org.uk/llms.txt): command line and Python client for SignalK History and Streaming APIs
 - [signalk-einklabel-plugin](https://signalk-einklabel.rhizomatics.org.uk/llms.txt): SignalK data on eInk electronic shelf labels
 - [signalk-datalab-plugin](https://signalk-datalab.rhizomatics.org.uk/llms.txt): marimo data analysis notebooks for SignalK, in the browser
+- [signalk-delta-squelch-plugin](https://signalk-delta-squelch.rhizomatics.org.uk/llms.txt): rounds noisy SignalK deltas to each sensor's real precision and drops insignificant or unchanging ones
 - [Boat Tech Directory](https://boat-tech-directory.rhizomatics.org.uk/llms.txt): directory of boat software, hardware and data standards
 
 SignalK plugins without a documentation site are documented in their GitHub README.
