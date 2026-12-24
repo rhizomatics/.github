@@ -63,7 +63,7 @@ Rhizomatics builds open source tools for [SignalK](https://signalk.org/), the op
 
     Reads Bluetti power station sensor data for battery level, solar input, inverter and more, with configuration for over 20 models, including the encrypted V2 models (EL30V2, EL100V2, PR30V2, PR100V2), which need no key. Some older models that scramble their data need a key file from Bluetti support.
 
--   :material-filter-variant: **[signalk-delta-squelch-plugin](https://github.com/rhizomatics/signalk-delta-squelch-plugin)**
+-   :material-filter-variant: **[signalk-delta-squelch-plugin](https://signalk-delta-squelch.rhizomatics.org.uk)**
 
     ---
 

@@ -70,13 +70,14 @@ the wider Home Assistant, Python and Docker ecosystems.
 
     ---
 
-    Instant set up live activity notifications for household appliances, using Supernotify and Home Assistant
+    Notifications and Live Activities when household appliances start and finish, with no automations or YAML. Uses Supernotify where installed
 
 -   :material-cctv: **[Camera AutoNotify](https://camera-autonotify.rhizomatics.org.uk)**
 
     ---
 
-    Instant set up notifications for security cameras, including Frigate events and GenAI interpretations, using Supernotify and Home Assistant
+    Security camera notifications with no blueprint, automations or YAML: Frigate reviews with GenAI descriptions, ONVIF
+    camera events, number plates with visit history, and alerts when a camera goes down. Best with Supernotify
 
 -   :material-bluetooth-transfer: **[pico-ble-proxy](https://github.com/rhizomatics/pico-ble-proxy)**
 
