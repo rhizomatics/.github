@@ -3,6 +3,8 @@
 minimum_release_age = "7d"
 
 [tools]
+"github:jdx/arbitre" = "latest"
 prek = "latest"
+shellcheck = "latest"
 python = "3.14"
 uv = "latest"
